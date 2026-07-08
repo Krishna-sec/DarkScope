@@ -132,31 +132,38 @@ The SQLite database is automatically created and populated with synthetic breach
 
 ### Home Page
 
-![Home Page](screenshots/home.png)
+<img width="870" height="707" alt="image" src="https://github.com/user-attachments/assets/d18a161a-a56e-44a0-87b4-f23a303b6731" />
+
 
 ### Registration
 
-![Registration](screenshots/register.png)
+<img width="1920" height="1080" alt="Screenshot (408)" src="https://github.com/user-attachments/assets/efff1864-2786-4ef9-91eb-4767f0f1985b" />
+
 
 ### Login
 
-![Login](screenshots/login.png)
+<img width="857" height="697" alt="image" src="https://github.com/user-attachments/assets/fdf9205a-87e3-4391-8653-371cc64140fd" />
+
 
 ### Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+<img width="1920" height="1080" alt="Screenshot (412)" src="https://github.com/user-attachments/assets/f6d0dc56-d3b0-4f18-b119-2d4328148ccf" />
+
 
 ### Email Exposure Scanner
 
-![Scanner](screenshots/scanner.png)
+<img width="1920" height="1080" alt="Screenshot (413)" src="https://github.com/user-attachments/assets/795e475a-0eba-4d23-86f6-ca528d9f5370" />
+
 
 ### Breach Detection Result
 
-![Result](screenshots/result.png)
+<img width="1920" height="1080" alt="Screenshot (415)" src="https://github.com/user-attachments/assets/dcbef774-7ae5-4e0f-9cbd-17814e4c8eb5" />
+
 
 ### Threat Library
 
-![Threat Library](screenshots/threat-library.png)
+<img width="930" height="706" alt="image" src="https://github.com/user-attachments/assets/20d27984-0caf-49cf-b733-a02819c775bc" />
+
 
 ---
 
